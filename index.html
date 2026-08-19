@@ -1,0 +1,782 @@
+<div id="sise-introduccion-modulo2">
+
+<style>
+#sise-introduccion-modulo2{
+  --pink:#FF0050;
+  --pink-soft:#FFF0F5;
+  --dark:#171416;
+  --dark-2:#231F20;
+  --wine:#54152B;
+  --gray:#625B5E;
+  --light:#F8F6F7;
+  --border:#E9E1E4;
+  width:100%;
+  max-width:1400px;
+  margin:0 auto;
+  padding:0 0 45px;
+  overflow:hidden;
+  color:var(--dark-2);
+  background:#FFFFFF;
+  font-family:Arial, Helvetica, sans-serif;
+  line-height:1.5;
+}
+
+#sise-introduccion-modulo2 *{
+  box-sizing:border-box;
+}
+
+#sise-introduccion-modulo2 .sise-container{
+  width:100%;
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 24px;
+}
+
+/* PORTADA */
+
+#sise-introduccion-modulo2 .sise-hero{
+  position:relative;
+  overflow:hidden;
+  padding:66px 0 92px;
+  color:#FFFFFF;
+  background:
+    radial-gradient(circle at 90% 10%,rgba(255,0,80,.25),transparent 34%),
+    radial-gradient(circle at 8% 100%,rgba(115,22,54,.45),transparent 38%),
+    linear-gradient(125deg,#151314 0%,#241B1F 52%,#4A1026 100%);
+}
+
+#sise-introduccion-modulo2 .sise-hero:before{
+  content:"";
+  position:absolute;
+  width:420px;
+  height:420px;
+  right:-120px;
+  top:-170px;
+  border:2px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+#sise-introduccion-modulo2 .sise-hero:after{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:55px;
+  top:-55px;
+  border:1px solid rgba(255,0,80,.22);
+  border-radius:50%;
+}
+
+#sise-introduccion-modulo2 .sise-dot-pattern{
+  position:absolute;
+  left:24px;
+  top:22px;
+  width:105px;
+  height:75px;
+  opacity:.4;
+  background-image:radial-gradient(circle,#FF0050 1.6px,transparent 1.7px);
+  background-size:16px 16px;
+}
+
+#sise-introduccion-modulo2 .sise-hero-content{
+  position:relative;
+  z-index:2;
+  max-width:1000px;
+}
+
+#sise-introduccion-modulo2 .sise-module-label{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:18px;
+  padding:9px 15px;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;
+  color:#FFFFFF;
+  background:rgba(255,255,255,.06);
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:1.1px;
+  text-transform:uppercase;
+}
+
+#sise-introduccion-modulo2 .sise-module-dot{
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--pink);
+  box-shadow:0 0 0 5px rgba(255,0,80,.14);
+}
+
+#sise-introduccion-modulo2 .sise-hero h1{
+  max-width:1000px;
+  margin:0 0 22px;
+  color:#FFFFFF;
+  font-size:clamp(38px,5.5vw,65px);
+  line-height:1.06;
+  font-weight:900;
+  letter-spacing:-1.8px;
+}
+
+#sise-introduccion-modulo2 .sise-hero h1 span{
+  color:var(--pink);
+}
+
+#sise-introduccion-modulo2 .sise-hero-description{
+  max-width:900px;
+  margin:0;
+  color:rgba(255,255,255,.84);
+  font-size:19px;
+  line-height:1.65;
+}
+
+/* RESULTADO DE APRENDIZAJE */
+
+#sise-introduccion-modulo2 .sise-result-wrap{
+  position:relative;
+  z-index:4;
+  max-width:1180px;
+  margin:-42px auto 38px;
+  padding:0 24px;
+}
+
+#sise-introduccion-modulo2 .sise-result-card{
+  padding:29px 31px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:17px;
+  color:#FFFFFF;
+  background:
+    radial-gradient(circle at 96% 10%,rgba(255,0,80,.22),transparent 38%),
+    linear-gradient(135deg,#211D1F,#331421);
+  box-shadow:0 16px 38px rgba(35,31,32,.2);
+}
+
+#sise-introduccion-modulo2 .sise-result-label{
+  display:block;
+  margin-bottom:7px;
+  color:#FF7EA7;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1.3px;
+  text-transform:uppercase;
+}
+
+#sise-introduccion-modulo2 .sise-result-card h2{
+  margin:0 0 12px;
+  color:#FFFFFF;
+  font-size:27px;
+  line-height:1.2;
+}
+
+#sise-introduccion-modulo2 .sise-result-card p{
+  margin:0;
+  color:rgba(255,255,255,.8);
+  font-size:16px;
+  line-height:1.65;
+}
+
+/* PRESENTACIÓN */
+
+#sise-introduccion-modulo2 .sise-intro{
+  margin-bottom:31px;
+  padding:24px 26px;
+  border-left:6px solid var(--pink);
+  border-radius:0 14px 14px 0;
+  background:linear-gradient(90deg,#FFF0F5,#FFF9FB);
+}
+
+#sise-introduccion-modulo2 .sise-intro p{
+  margin:0;
+  color:#433B3E;
+  font-size:17px;
+  line-height:1.65;
+}
+
+/* RESUMEN */
+
+#sise-introduccion-modulo2 .sise-summary{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  margin-bottom:34px;
+}
+
+#sise-introduccion-modulo2 .sise-summary-card{
+  padding:22px 18px;
+  border:1px solid var(--border);
+  border-radius:15px;
+  text-align:center;
+  background:#FFFFFF;
+  box-shadow:0 8px 20px rgba(35,31,32,.06);
+}
+
+#sise-introduccion-modulo2 .sise-summary-icon{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:48px;
+  height:48px;
+  margin:0 auto 14px;
+  border-radius:50%;
+  color:#FFFFFF;
+  background:linear-gradient(135deg,#FF0050,#FF477C);
+  font-size:16px;
+  font-weight:900;
+  box-shadow:0 0 0 6px rgba(255,0,80,.08);
+}
+
+#sise-introduccion-modulo2 .sise-summary-card strong{
+  display:block;
+  margin-bottom:5px;
+  color:#231F20;
+  font-size:18px;
+}
+
+#sise-introduccion-modulo2 .sise-summary-card span{
+  color:#6A6265;
+  font-size:13px;
+}
+
+/* TEMAS */
+
+#sise-introduccion-modulo2 .sise-topic{
+  margin-bottom:34px;
+  overflow:hidden;
+  border:1px solid var(--border);
+  border-radius:18px;
+  background:#FFFFFF;
+  box-shadow:0 14px 34px rgba(35,31,32,.08);
+}
+
+#sise-introduccion-modulo2 .sise-topic-header{
+  position:relative;
+  overflow:hidden;
+  padding:30px 32px;
+  color:#FFFFFF;
+  background:
+    radial-gradient(circle at 95% 0,rgba(255,0,80,.23),transparent 37%),
+    linear-gradient(130deg,#211D1F 0%,#421123 100%);
+}
+
+#sise-introduccion-modulo2 .sise-topic-header:after{
+  content:"";
+  position:absolute;
+  width:145px;
+  height:145px;
+  right:-42px;
+  top:-68px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+#sise-introduccion-modulo2 .sise-topic-number{
+  position:relative;
+  z-index:2;
+  display:inline-block;
+  margin-bottom:10px;
+  padding:7px 13px;
+  border-radius:999px;
+  color:#FFFFFF;
+  background:var(--pink);
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:1px;
+}
+
+#sise-introduccion-modulo2 .sise-topic-header h2{
+  position:relative;
+  z-index:2;
+  margin:0;
+  color:#FFFFFF;
+  font-size:30px;
+  line-height:1.25;
+}
+
+#sise-introduccion-modulo2 .sise-topic-body{
+  padding:30px 32px 34px;
+}
+
+/* CONTENIDO GENERAL */
+
+#sise-introduccion-modulo2 .sise-content-box{
+  padding:25px;
+  border:1px solid #E8DFE2;
+  border-left:6px solid var(--pink);
+  border-radius:14px;
+  background:#FAF8F9;
+}
+
+#sise-introduccion-modulo2 .sise-content-box h3{
+  margin:0 0 13px;
+  color:#231F20;
+  font-size:22px;
+}
+
+#sise-introduccion-modulo2 .sise-content-box p{
+  margin:0 0 15px;
+  color:#5F575A;
+  font-size:16px;
+  line-height:1.65;
+}
+
+#sise-introduccion-modulo2 .sise-content-box p:last-child{
+  margin-bottom:0;
+}
+
+#sise-introduccion-modulo2 .sise-topic-points{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+  margin-top:21px;
+}
+
+#sise-introduccion-modulo2 .sise-point{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  padding:16px;
+  border:1px solid #EEE5E8;
+  border-radius:12px;
+  background:#FFFFFF;
+}
+
+#sise-introduccion-modulo2 .sise-point-number{
+  display:flex;
+  flex:0 0 34px;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  color:#FFFFFF;
+  background:var(--pink);
+  font-size:13px;
+  font-weight:800;
+}
+
+#sise-introduccion-modulo2 .sise-point p{
+  margin:0;
+  color:#5F575A;
+  font-size:14px;
+  line-height:1.5;
+}
+
+/* CIERRE */
+
+#sise-introduccion-modulo2 .sise-closing{
+  margin-top:8px;
+  padding:30px;
+  border-radius:17px;
+  text-align:center;
+  color:#FFFFFF;
+  background:
+    radial-gradient(circle at 15% 90%,rgba(255,0,80,.16),transparent 35%),
+    radial-gradient(circle at 90% 10%,rgba(255,0,80,.24),transparent 35%),
+    linear-gradient(135deg,#171416,#35111F);
+}
+
+#sise-introduccion-modulo2 .sise-closing h2{
+  margin:0 0 12px;
+  color:#FFFFFF;
+  font-size:29px;
+}
+
+#sise-introduccion-modulo2 .sise-closing p{
+  max-width:780px;
+  margin:0 auto;
+  color:rgba(255,255,255,.8);
+  font-size:16px;
+  line-height:1.65;
+}
+
+
+/* BOTÓN CONTINUAR */
+
+#sise-introduccion-modulo2 .sise-continue-wrap{
+  display:flex;
+  justify-content:center;
+  margin-top:24px;
+}
+
+#sise-introduccion-modulo2 .sise-continue-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:180px;
+  padding:14px 30px;
+  border-radius:999px;
+  color:#FFFFFF;
+  background:var(--pink);
+  font-size:16px;
+  font-weight:800;
+  text-decoration:none;
+  box-shadow:0 10px 22px rgba(255,0,80,.22);
+  transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+#sise-introduccion-modulo2 .sise-continue-btn:hover,
+#sise-introduccion-modulo2 .sise-continue-btn:focus{
+  background:#E50048;
+  transform:translateY(-2px);
+  box-shadow:0 14px 26px rgba(255,0,80,.28);
+}
+
+#sise-introduccion-modulo2 .sise-continue-btn:focus-visible{
+  outline:3px solid rgba(255,0,80,.28);
+  outline-offset:3px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width:850px){
+
+  #sise-introduccion-modulo2 .sise-summary,
+  #sise-introduccion-modulo2 .sise-topic-points{
+    grid-template-columns:1fr;
+  }
+}
+
+@media screen and (max-width:600px){
+
+  #sise-introduccion-modulo2 .sise-container,
+  #sise-introduccion-modulo2 .sise-result-wrap{
+    padding-left:16px;
+    padding-right:16px;
+  }
+
+  #sise-introduccion-modulo2 .sise-hero{
+    padding:46px 0 74px;
+  }
+
+  #sise-introduccion-modulo2 .sise-hero h1{
+    font-size:37px;
+    letter-spacing:-1px;
+  }
+
+  #sise-introduccion-modulo2 .sise-hero-description{
+    font-size:17px;
+  }
+
+  #sise-introduccion-modulo2 .sise-result-card{
+    padding:24px 21px;
+  }
+
+  #sise-introduccion-modulo2 .sise-result-card h2{
+    font-size:24px;
+  }
+
+  #sise-introduccion-modulo2 .sise-topic-header,
+  #sise-introduccion-modulo2 .sise-topic-body{
+    padding:24px 20px;
+  }
+
+  #sise-introduccion-modulo2 .sise-topic-header h2{
+    font-size:25px;
+  }
+}
+</style>
+
+<!-- PORTADA -->
+
+<div class="sise-hero">
+
+  <div class="sise-dot-pattern"></div>
+
+  <div class="sise-container">
+
+    <div class="sise-hero-content">
+
+      <div class="sise-module-label">
+        <span class="sise-module-dot"></span>
+        Módulo 2
+      </div>
+
+      <h1>
+        Diseño de <span>experiencias activas</span> en modalidades a distancia
+      </h1>
+
+      <p class="sise-hero-description">
+        En este módulo diseñarás experiencias de aprendizaje activas utilizando
+        herramientas digitales con propósito pedagógico y principios andragógicos,
+        para fortalecer la participación, la autonomía y el pensamiento crítico
+        del estudiante adulto.
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- RESULTADO DE APRENDIZAJE -->
+
+<div class="sise-result-wrap">
+
+  <div class="sise-result-card">
+
+    <span class="sise-result-label">
+      Resultado de aprendizaje del módulo
+    </span>
+
+    <h2>¿Qué lograrás al finalizar?</h2>
+
+    <p>
+      Diseñar experiencias de aprendizaje activas utilizando herramientas digitales
+      alineadas a principios andragógicos para fortalecer la participación, autonomía
+      y pensamiento crítico del estudiante adulto mediante la elaboración de una
+      propuesta instruccional aplicable a su contexto docente.
+    </p>
+
+  </div>
+
+</div>
+
+<div class="sise-container">
+
+  <!-- PRESENTACIÓN -->
+
+  <div class="sise-intro">
+
+    <p>
+      Durante este módulo abordarás dos temas orientados a integrar herramientas
+      digitales con intención pedagógica y a diseñar experiencias activas para
+      estudiantes adultos en modalidad a distancia. Analizarás casos, justificarás
+      decisiones pedagógicas y elaborarás una propuesta aplicable a tu contexto docente.
+    </p>
+
+  </div>
+
+  <!-- RESUMEN -->
+
+  <div class="sise-summary">
+
+    <div class="sise-summary-card">
+
+      <div class="sise-summary-icon">02</div>
+
+      <strong>Dos temas</strong>
+
+      <span>Contenidos articulados</span>
+
+    </div>
+
+    <div class="sise-summary-card">
+
+      <div class="sise-summary-icon">2h</div>
+
+      <strong>120 minutos</strong>
+
+      <span>Tiempo estimado</span>
+
+    </div>
+
+    <div class="sise-summary-card">
+
+      <div class="sise-summary-icon">A</div>
+
+      <strong>Asíncrono</strong>
+
+      <span>Aprendizaje flexible</span>
+
+    </div>
+
+  </div>
+
+  <!-- TEMA 3 -->
+
+  <section class="sise-topic">
+
+    <div class="sise-topic-header">
+
+      <span class="sise-topic-number">
+        TEMA 03
+      </span>
+
+      <h2>
+        Uso pedagógico de herramientas digitales
+      </h2>
+
+    </div>
+
+    <div class="sise-topic-body">
+
+      <div class="sise-content-box">
+
+        <h3>¿Qué veremos en este tema?</h3>
+
+        <p>
+          En este tema analizarás el uso pedagógico de las herramientas digitales y
+          la diferencia entre incorporar tecnología y diseñar una estrategia con un
+          propósito de aprendizaje claramente definido. Revisarás criterios para
+          seleccionar recursos según los objetivos, la participación y la autonomía
+          que se busca promover en el estudiante adulto.
+        </p>
+
+        <p>
+          También analizarás casos de uso efectivo e inefectivo para justificar
+          decisiones pedagógicas y construir una matriz de alineación entre la
+          herramienta digital, el propósito pedagógico y el nivel de autonomía promovido.
+        </p>
+
+        <div class="sise-topic-points">
+
+          <div class="sise-point">
+
+            <span class="sise-point-number">01</span>
+
+            <p>
+              Diferencia entre herramienta digital, estrategia pedagógica y propósito de aprendizaje.
+            </p>
+
+          </div>
+
+          <div class="sise-point">
+
+            <span class="sise-point-number">02</span>
+
+            <p>
+              Criterios de selección según objetivos, participación y autonomía del estudiante adulto.
+            </p>
+
+          </div>
+
+          <div class="sise-point">
+
+            <span class="sise-point-number">03</span>
+
+            <p>
+              Buenas prácticas para equilibrar interacción, autonomía y acompañamiento docente.
+            </p>
+
+          </div>
+
+          <div class="sise-point">
+
+            <span class="sise-point-number">04</span>
+
+            <p>
+              Análisis de casos y elaboración de una matriz de alineación pedagógica.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TEMA 4 -->
+
+  <section class="sise-topic">
+
+    <div class="sise-topic-header">
+
+      <span class="sise-topic-number">
+        TEMA 04
+      </span>
+
+      <h2>
+        Diseño de experiencias activas para aprendizaje adulto
+      </h2>
+
+    </div>
+
+    <div class="sise-topic-body">
+
+      <div class="sise-content-box">
+
+        <h3>¿Qué veremos en este tema?</h3>
+
+        <p>
+          En este tema diseñarás una experiencia activa para estudiantes adultos en
+          modalidad virtual, integrando principios de aprendizaje experiencial,
+          secuenciación didáctica, participación significativa, <em>engagement</em>,
+          pensamiento crítico y aprendizaje autónomo.
+        </p>
+
+        <p>
+          Aplicarás estos criterios en una asignatura real para construir una propuesta
+          coherente entre actividades, evidencias, evaluación y herramientas digitales,
+          orientada a favorecer la transferencia del aprendizaje al contexto profesional.
+        </p>
+
+        <div class="sise-topic-points">
+
+          <div class="sise-point">
+
+            <span class="sise-point-number">01</span>
+
+            <p>
+              Diseño de experiencias activas y fundamentos del aprendizaje experiencial.
+            </p>
+
+          </div>
+
+          <div class="sise-point">
+
+            <span class="sise-point-number">02</span>
+
+            <p>
+              Secuenciación didáctica y estrategias para promover participación significativa.
+            </p>
+
+          </div>
+
+          <div class="sise-point">
+
+            <span class="sise-point-number">03</span>
+
+            <p>
+              Integración de <em>engagement</em>, pensamiento crítico y aprendizaje autónomo.
+            </p>
+
+          </div>
+
+          <div class="sise-point">
+
+            <span class="sise-point-number">04</span>
+
+            <p>
+              Coherencia entre actividades, evidencias, evaluación y recursos digitales.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CIERRE -->
+
+  <div class="sise-closing">
+
+    <h2>
+      Diseñar para activar el aprendizaje
+    </h2>
+
+    <p>
+      Este módulo te permitirá integrar herramientas digitales con propósito pedagógico
+      y diseñar experiencias activas que fortalezcan la autonomía, la participación y
+      el pensamiento crítico del estudiante adulto en modalidades a distancia.
+    </p>
+
+  </div>
+
+  <div class="sise-continue-wrap">
+    <a
+      class="sise-continue-btn"
+      href="https://aulad.educad.pe/courses/536/discussion_topics/905?module_item_id=6062"
+      target="_top"
+    >continuar</a>
+  </div>
+
+</div>
+
+</div>
